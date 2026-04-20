@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <style>
+    /* 1. Hacemos que el fondo ocupe toda la pantalla y centre el contenido */
+    .pantalla-completa {
+      display: flex;
+      justify-content: center;
+      /* Centra horizontalmente */
+      align-items: center;
+      /* Centra verticalmente */
+      height: 100vh;
+      /* Usa el 100% de la altura de la ventana */
+      background-color: #f0f2f5;
+      /* Un gris muy claro de fondo */
+      margin: 0;
+    }
+
+    /* 2. Le damos forma al recuadro blanco */
+    .recuadro-login {
+      background-color: white;
+      padding: 40px;
+      border-radius: 10px;
+      /* Bordes redondeados */
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      /* Sombra suave para que resalte */
+      width: 100%;
+      max-width: 400px;
+      /* Ancho máximo del recuadro */
+      text-align: center;
+      /* Centra el texto dentro del recuadro */
+      font-family: Arial, sans-serif;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="pantalla-completa">
+    <div class="recuadro-login">
+      <h2>Iniciar Sesión</h2>
+      <p>Ingresa tus credenciales del sistema POS</p>
+    </div>
+  </div>
+</body>
+
+</html>
