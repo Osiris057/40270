@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Mostrar Informacion</h1>
+    <button onclick="cargar_informacion()">Cargar Informacion</button>
+    <table border="1" id="tabla">
+        <!--<tr>
+            <td>4</td>
+            <td>4</td>
+            <td>4</td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>4</td>
+            <td>4</td>-->
+        </tr>
+    </table>
+    <script>
+        let datos = ["usuario", "password", "john", 123, "jane", 456, "otro", 789]
+        let cadena ="<tr>"; 
+        let contador = 0
+        function cargar_informacion() {
+            let tabla = document.getElementById("tabla");
+            for (const key in datos) {
+                const element = datos[key];
+                cadena += "<td>" + element + "</td>"
+                contador+= 1
+                if (contador==2){
+                    cadena += "</tr><tr>"
+                    contador = 0
+                }                
+            }
+            tabla.innerHTML = cadena
+
+            //tabla.innerHTML = "<tr><td></td></tr>";
+        }
+    </script>
+</body>
+</html>
